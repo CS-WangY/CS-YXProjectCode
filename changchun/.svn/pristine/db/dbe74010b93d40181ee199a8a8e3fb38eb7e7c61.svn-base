@@ -1,0 +1,44 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using SqlSugar;
+namespace WebFirst.Entities
+{
+    /// <summary>
+    /// 出入库分录
+    ///</summary>
+    [SugarTable("t_IOStockEntry")]
+    public class IOStockEntry
+    {
+        /// <summary>
+        /// 主键 
+        ///</summary>
+         [SugarColumn(ColumnName="FEntryID" ,IsPrimaryKey = true ,IsIdentity = true  )]
+         public int FEntryID { get; set; }
+        /// <summary>
+        /// 外键 
+        ///</summary>
+         [SugarColumn(ColumnName="FID"    )]
+         public int? FID { get; set; }
+        /// <summary>
+        /// 序号 
+        ///</summary>
+         [SugarColumn(ColumnName="FSEQ"    )]
+         public int? FSEQ { get; set; }
+        /// <summary>
+        /// 类别 
+        ///</summary>
+         [SugarColumn(ColumnName="FType"    )]
+         public string FType { get; set; }
+        /// <summary>
+        /// 废物代码 
+        ///</summary>
+         [SugarColumn(ColumnName="FWLDM"    )]
+         public int? FWLDM { get; set; }
+        /// <summary>
+        /// 重量（kg） 
+        ///</summary>
+         [SugarColumn(ColumnName="FZL"    )]
+         public decimal? FZL { get; set; }
+    }
+}

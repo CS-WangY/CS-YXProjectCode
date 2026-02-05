@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DataModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Id>35546930-c980-4e0c-9578-272ba2a6d250</Id>
+  <MasterId>K3Cloud</MasterId>
+  <Name>元数据包</Name>
+  <Developer>
+    <Id>IBHC-LMFG-QIMZ-SCXH-QMVF</Id>
+    <DevCode>HYNY</DevCode>
+    <Level>1</Level>
+    <Name>HYNY</Name>
+  </Developer>
+  <RequiredPackages />
+  <IsSuperPkg>false</IsSuperPkg>
+  <IncludedExtended>false</IncludedExtended>
+  <DevPhase>Unknown</DevPhase>
+  <CanBeStopped>false</CanBeStopped>
+  <DeployEdition>ALL</DeployEdition>
+  <PatchType>ALL</PatchType>
+  <Deploy>Business</Deploy>
+  <PackageCategory>FuncPackage</PackageCategory>
+  <IsReplace>true</IsReplace>
+  <LocaleId>0</LocaleId>
+  <BasedBOSPackageId>K3CloudV1.0_MuPan3_BOS_DM</BasedBOSPackageId>
+  <CommonScript>
+    <CommonScripts Seq="0">
+      <Scripts />
+    </CommonScripts>
+  </CommonScript>
+  <LinkBusinessObjects />
+  <BusinessObjects>
+    <BusinessObject Target="CompileAndPackage" Id="4d3294d1-959b-4781-b1d3-a084132de204.dym" Status="Updated" ComponentPath="..\CommonFile\4d3294d1-959b-4781-b1d3-a084132de204.dym" Type="Meta">4d3294d1-959b-4781-b1d3-a084132de204.dym</BusinessObject>
+    <BusinessObject Target="CompileAndPackage" Id="4d3294d1-959b-4781-b1d3-a084132de204.2052.dymx" Status="Updated" ComponentPath="..\CommonFile\4d3294d1-959b-4781-b1d3-a084132de204.2052.dymx" Type="LanguageRes">4d3294d1-959b-4781-b1d3-a084132de204.2052.dymx</BusinessObject>
+    <BusinessObject Target="CompileAndPackage" Id="4d3294d1-959b-4781-b1d3-a084132de204.1033.dymx" Status="Updated" ComponentPath="..\CommonFile\4d3294d1-959b-4781-b1d3-a084132de204.1033.dymx" Type="LanguageRes">4d3294d1-959b-4781-b1d3-a084132de204.1033.dymx</BusinessObject>
+    <BusinessObject Target="CompileAndPackage" Id="4d3294d1-959b-4781-b1d3-a084132de204.3076.dymx" Status="Updated" ComponentPath="..\CommonFile\4d3294d1-959b-4781-b1d3-a084132de204.3076.dymx" Type="LanguageRes">4d3294d1-959b-4781-b1d3-a084132de204.3076.dymx</BusinessObject>
+    <BusinessObject Target="CompileAndPackage" Id="e1320ca0-f3e6-4fbe-b4ac-1d138b57400a.dym" Status="Updated" ComponentPath="..\CommonFile\e1320ca0-f3e6-4fbe-b4ac-1d138b57400a.dym" Type="Meta">e1320ca0-f3e6-4fbe-b4ac-1d138b57400a.dym</BusinessObject>
+    <BusinessObject Target="CompileAndPackage" Id="e1320ca0-f3e6-4fbe-b4ac-1d138b57400a.2052.dymx" Status="Updated" ComponentPath="..\CommonFile\e1320ca0-f3e6-4fbe-b4ac-1d138b57400a.2052.dymx" Type="LanguageRes">e1320ca0-f3e6-4fbe-b4ac-1d138b57400a.2052.dymx</BusinessObject>
+    <BusinessObject Target="CompileAndPackage" Id="e1320ca0-f3e6-4fbe-b4ac-1d138b57400a.1033.dymx" Status="Updated" ComponentPath="..\CommonFile\e1320ca0-f3e6-4fbe-b4ac-1d138b57400a.1033.dymx" Type="LanguageRes">e1320ca0-f3e6-4fbe-b4ac-1d138b57400a.1033.dymx</BusinessObject>
+    <BusinessObject Target="CompileAndPackage" Id="e1320ca0-f3e6-4fbe-b4ac-1d138b57400a.3076.dymx" Status="Updated" ComponentPath="..\CommonFile\e1320ca0-f3e6-4fbe-b4ac-1d138b57400a.3076.dymx" Type="LanguageRes">e1320ca0-f3e6-4fbe-b4ac-1d138b57400a.3076.dymx</BusinessObject>
+  </BusinessObjects>
+  <ResourceObject />
+  <StartScript>
+    <SchemaScript Seq="0">
+      <Scripts />
+    </SchemaScript>
+    <ConsoleMenuScript Seq="0">
+      <Scripts>
+        <SqlScript Target="CompileAndPackage" ComponentPath="..\Sql\menu.sql" SqlSyntaxType="KSQL" Assertion="Semicolon" Seq="0" Id="" UniqueScope="ISV" VerRule="ByContent" Level="0" Name="menu.sql">menu.sql</SqlScript>
+        <SqlScript Target="CompileAndPackage" ComponentPath="..\Sql\topClass.sql" SqlSyntaxType="KSQL" Assertion="Semicolon" Seq="0" Id="" UniqueScope="ISV" VerRule="ByContent" Level="0" Name="topClass.sql">topClass.sql</SqlScript>
+        <SqlScript Target="CompileAndPackage" ComponentPath="..\Sql\subSystem.sql" SqlSyntaxType="KSQL" Assertion="Semicolon" Seq="0" Id="" UniqueScope="ISV" VerRule="ByContent" Level="0" Name="subSystem.sql">subSystem.sql</SqlScript>
+        <SqlScript Target="CompileAndPackage" ComponentPath="..\Sql\Permission.sql" SqlSyntaxType="KSQL" Assertion="Semicolon" Seq="0" Id="" UniqueScope="ISV" VerRule="ByContent" Level="0" Name="Permission.sql">Permission.sql</SqlScript>
+        <SqlScript Target="CompileAndPackage" ComponentPath="..\Sql\SystemParameter.sql" SqlSyntaxType="KSQL" Assertion="Semicolon" Seq="0" Id="" UniqueScope="ISV" VerRule="ByContent" Level="0" Name="SystemParameter.sql">SystemParameter.sql</SqlScript>
+        <SqlScript Target="CompileAndPackage" ComponentPath="..\Sql\NoteTemplateLanguage.sql" SqlSyntaxType="KSQL" Assertion="Semicolon" Seq="0" Id="" UniqueScope="ISV" VerRule="ByContent" Level="0" Name="NoteTemplateLanguage.sql">NoteTemplateLanguage.sql</SqlScript>
+        <SqlScript Target="CompileAndPackage" ComponentPath="..\Sql\WNReportDevReport.sql" SqlSyntaxType="KSQL" Assertion="Semicolon" Seq="0" Id="" UniqueScope="ISV" VerRule="ByContent" Level="0" Name="WNReportDevReport.sql">WNReportDevReport.sql</SqlScript>
+      </Scripts>
+    </ConsoleMenuScript>
+    <SimpleDataScript Seq="0">
+      <Scripts />
+    </SimpleDataScript>
+    <DependentDataScript Seq="0">
+      <Scripts />
+    </DependentDataScript>
+    <PrepareDatas />
+  </StartScript>
+  <AutoUpdateTable>true</AutoUpdateTable>
+  <StopScript />
+</DataModel>

@@ -1,0 +1,29 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using SqlSugar;
+namespace WebFirst.Entities
+{
+    /// <summary>
+    /// 权限表
+    ///</summary>
+    [SugarTable("t_permissions")]
+    public class permissions
+    {
+        /// <summary>
+        /// 主键 
+        ///</summary>
+         [SugarColumn(ColumnName="FID" ,IsPrimaryKey = true ,IsIdentity = true  )]
+         public int FID { get; set; }
+        /// <summary>
+        /// 编码 
+        ///</summary>
+         [SugarColumn(ColumnName="FCode"    )]
+         public string Code { get; set; }
+        /// <summary>
+        /// 名称 
+        ///</summary>
+         [SugarColumn(ColumnName="FName"    )]
+         public string Name { get; set; }
+    }
+}

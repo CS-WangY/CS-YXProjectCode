@@ -1,0 +1,785 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>WebFirst.Api</name>
+    </assembly>
+    <members>
+        <member name="M:WebFirst.Api.Controllers.CollectController.InsertOneToMany(WebFirst.Entities.Collect)">
+            <summary>
+            关联新增
+            </summary>
+            <param name="data"></param>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.CollectController.UpdateOneToMany(WebFirst.Entities.Collect)">
+            <summary>
+            关联更新
+            </summary>
+            <param name="data"></param>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.CollectController.DelOneToMany(System.Int32)">
+            <summary>
+            关联删除
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.CollectController.GetList">
+            <summary>
+            获取所有
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.CollectController.GetById(System.Int32)">
+            <summary>
+            根据主键获取
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.CollectController.DeleteByIds(System.Object[])">
+            <summary>
+            根据主键删除
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.CollectController.Add(WebFirst.Entities.Collect)">
+            <summary>
+            添加 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.CollectController.InsertReturnIdentity(WebFirst.Entities.Collect)">
+            <summary>
+            添加返回自增
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.CollectController.Update(WebFirst.Entities.Collect)">
+            <summary>
+            修改
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.CollectController.CommonPage(WebFirst.Services.QueryParameters,System.Int32,System.Int32)">
+            <summary>
+            通用分页 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.CollectEntryController.GetList">
+            <summary>
+            获取所有
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.CollectEntryController.GetById(System.Int32)">
+            <summary>
+            根据主键获取
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.CollectEntryController.DeleteByIds(System.Object[])">
+            <summary>
+            根据主键删除
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.CollectEntryController.Add(WebFirst.Entities.CollectEntry)">
+            <summary>
+            添加 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.CollectEntryController.InsertReturnIdentity(WebFirst.Entities.CollectEntry)">
+            <summary>
+            添加返回自增
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.CollectEntryController.Update(WebFirst.Entities.CollectEntry)">
+            <summary>
+            修改
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.CollectEntryController.CommonPage(WebFirst.Services.QueryParameters,System.Int32,System.Int32)">
+            <summary>
+            通用分页 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.DBController.CreateDB">
+            <summary>
+            创建数据库
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IndustryDisposalController.InsertOneToMany(WebFirst.Entities.IndustryDisposal)">
+            <summary>
+            关联新增
+            </summary>
+            <param name="data"></param>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IndustryDisposalController.UpdateOneToMany(WebFirst.Entities.IndustryDisposal)">
+            <summary>
+            关联更新
+            </summary>
+            <param name="data"></param>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IndustryDisposalController.DelOneToMany(System.Int32)">
+            <summary>
+            关联删除
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IndustryDisposalController.GetList">
+            <summary>
+            获取所有
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IndustryDisposalController.GetById(System.Int32)">
+            <summary>
+            根据主键获取
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IndustryDisposalController.DeleteByIds(System.Object[])">
+            <summary>
+            根据主键删除
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IndustryDisposalController.Add(WebFirst.Entities.IndustryDisposal)">
+            <summary>
+            添加 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IndustryDisposalController.InsertReturnIdentity(WebFirst.Entities.IndustryDisposal)">
+            <summary>
+            添加返回自增
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IndustryDisposalController.Update(WebFirst.Entities.IndustryDisposal)">
+            <summary>
+            修改
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IndustryDisposalController.CommonPage(WebFirst.Services.QueryParameters,System.Int32,System.Int32)">
+            <summary>
+            通用分页 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IndustryDisposalEntryController.GetList">
+            <summary>
+            获取所有
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IndustryDisposalEntryController.GetById(System.Int32)">
+            <summary>
+            根据主键获取
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IndustryDisposalEntryController.DeleteByIds(System.Object[])">
+            <summary>
+            根据主键删除
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IndustryDisposalEntryController.Add(WebFirst.Entities.IndustryDisposalEntry)">
+            <summary>
+            添加 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IndustryDisposalEntryController.InsertReturnIdentity(WebFirst.Entities.IndustryDisposalEntry)">
+            <summary>
+            添加返回自增
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IndustryDisposalEntryController.Update(WebFirst.Entities.IndustryDisposalEntry)">
+            <summary>
+            修改
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IndustryDisposalEntryController.CommonPage(WebFirst.Services.QueryParameters,System.Int32,System.Int32)">
+            <summary>
+            通用分页 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IOStockController.InsertOneToMany(WebFirst.Entities.IOStock)">
+            <summary>
+            关联新增
+            </summary>
+            <param name="data"></param>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IOStockController.UpdateOneToMany(WebFirst.Entities.IOStock)">
+            <summary>
+            关联更新
+            </summary>
+            <param name="data"></param>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IOStockController.DelOneToMany(System.Int32)">
+            <summary>
+            关联删除
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IOStockController.GetList">
+            <summary>
+            获取所有
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IOStockController.GetById(System.Int32)">
+            <summary>
+            根据主键获取
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IOStockController.DeleteByIds(System.Object[])">
+            <summary>
+            根据主键删除
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IOStockController.Add(WebFirst.Entities.IOStock)">
+            <summary>
+            添加 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IOStockController.InsertReturnIdentity(WebFirst.Entities.IOStock)">
+            <summary>
+            添加返回自增
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IOStockController.Update(WebFirst.Entities.IOStock)">
+            <summary>
+            修改
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IOStockController.CommonPage(WebFirst.Services.QueryParameters,System.Int32,System.Int32)">
+            <summary>
+            通用分页 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IOStockEntryController.GetList">
+            <summary>
+            获取所有
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IOStockEntryController.GetById(System.Int32)">
+            <summary>
+            根据主键获取
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IOStockEntryController.DeleteByIds(System.Object[])">
+            <summary>
+            根据主键删除
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IOStockEntryController.Add(WebFirst.Entities.IOStockEntry)">
+            <summary>
+            添加 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IOStockEntryController.InsertReturnIdentity(WebFirst.Entities.IOStockEntry)">
+            <summary>
+            添加返回自增
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IOStockEntryController.Update(WebFirst.Entities.IOStockEntry)">
+            <summary>
+            修改
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.IOStockEntryController.CommonPage(WebFirst.Services.QueryParameters,System.Int32,System.Int32)">
+            <summary>
+            通用分页 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.MedicalOrgController.GetList">
+            <summary>
+            获取所有
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.MedicalOrgController.GetById(System.Int32)">
+            <summary>
+            根据主键获取
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.MedicalOrgController.DeleteByIds(System.Object[])">
+            <summary>
+            根据主键删除
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.MedicalOrgController.Add(WebFirst.Entities.MedicalOrg)">
+            <summary>
+            添加 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.MedicalOrgController.InsertReturnIdentity(WebFirst.Entities.MedicalOrg)">
+            <summary>
+            添加返回自增
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.MedicalOrgController.Update(WebFirst.Entities.MedicalOrg)">
+            <summary>
+            修改
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.MedicalOrgController.CommonPage(WebFirst.Services.QueryParameters,System.Int32,System.Int32)">
+            <summary>
+            通用分页 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.OutsourcDisposalController.GetList">
+            <summary>
+            获取所有
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.OutsourcDisposalController.GetById(System.Int32)">
+            <summary>
+            根据主键获取
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.OutsourcDisposalController.InsertOneToMany(WebFirst.Entities.OutsourcDisposal)">
+            <summary>
+            关联新增
+            </summary>
+            <param name="data"></param>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.OutsourcDisposalController.UpdateOneToMany(WebFirst.Entities.OutsourcDisposal)">
+            <summary>
+            关联更新
+            </summary>
+            <param name="data"></param>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.OutsourcDisposalController.DelOneToMany(System.Int32)">
+            <summary>
+            关联删除
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.OutsourcDisposalController.DeleteByIds(System.Object[])">
+            <summary>
+            根据主键删除
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.OutsourcDisposalController.Add(WebFirst.Entities.OutsourcDisposal)">
+            <summary>
+            添加 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.OutsourcDisposalController.InsertReturnIdentity(WebFirst.Entities.OutsourcDisposal)">
+            <summary>
+            添加返回自增
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.OutsourcDisposalController.Update(WebFirst.Entities.OutsourcDisposal)">
+            <summary>
+            修改
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.OutsourcDisposalController.CommonPage(WebFirst.Services.QueryParameters,System.Int32,System.Int32)">
+            <summary>
+            通用分页 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.OutsourcDisposalEntryController.GetList">
+            <summary>
+            获取所有
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.OutsourcDisposalEntryController.GetById(System.Int32)">
+            <summary>
+            根据主键获取
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.OutsourcDisposalEntryController.DeleteByIds(System.Object[])">
+            <summary>
+            根据主键删除
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.OutsourcDisposalEntryController.Add(WebFirst.Entities.OutsourcDisposalEntry)">
+            <summary>
+            添加 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.OutsourcDisposalEntryController.InsertReturnIdentity(WebFirst.Entities.OutsourcDisposalEntry)">
+            <summary>
+            添加返回自增
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.OutsourcDisposalEntryController.Update(WebFirst.Entities.OutsourcDisposalEntry)">
+            <summary>
+            修改
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.OutsourcDisposalEntryController.CommonPage(WebFirst.Services.QueryParameters,System.Int32,System.Int32)">
+            <summary>
+            通用分页 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.permissionsController.GetList">
+            <summary>
+            获取所有
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.permissionsController.GetById(System.Int32)">
+            <summary>
+            根据主键获取
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.permissionsController.DeleteByIds(System.Object[])">
+            <summary>
+            根据主键删除
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.permissionsController.Add(WebFirst.Entities.permissions)">
+            <summary>
+            添加 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.permissionsController.InsertReturnIdentity(WebFirst.Entities.permissions)">
+            <summary>
+            添加返回自增
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.permissionsController.Update(WebFirst.Entities.permissions)">
+            <summary>
+            修改
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.permissionsController.CommonPage(WebFirst.Services.QueryParameters,System.Int32,System.Int32)">
+            <summary>
+            通用分页 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.ProduceDataController.InsertOneToMany(WebFirst.Entities.ProduceData)">
+            <summary>
+            关联新增
+            </summary>
+            <param name="data"></param>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.ProduceDataController.UpdateOneToMany(WebFirst.Entities.ProduceData)">
+            <summary>
+            关联更新
+            </summary>
+            <param name="data"></param>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.ProduceDataController.DelOneToMany(System.Int32)">
+            <summary>
+            关联删除
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.ProduceDataController.GetList">
+            <summary>
+            获取所有
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.ProduceDataController.GetById(System.Int32)">
+            <summary>
+            根据主键获取
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.ProduceDataController.DeleteByIds(System.Object[])">
+            <summary>
+            根据主键删除
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.ProduceDataController.Add(WebFirst.Entities.ProduceData)">
+            <summary>
+            添加 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.ProduceDataController.InsertReturnIdentity(WebFirst.Entities.ProduceData)">
+            <summary>
+            添加返回自增
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.ProduceDataController.Update(WebFirst.Entities.ProduceData)">
+            <summary>
+            修改
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.ProduceDataController.CommonPage(WebFirst.Services.QueryParameters,System.Int32,System.Int32)">
+            <summary>
+            通用分页 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.ProduceDataEntryController.GetList">
+            <summary>
+            获取所有
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.ProduceDataEntryController.GetById(System.Int32)">
+            <summary>
+            根据主键获取
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.ProduceDataEntryController.DeleteByIds(System.Object[])">
+            <summary>
+            根据主键删除
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.ProduceDataEntryController.Add(WebFirst.Entities.ProduceDataEntry)">
+            <summary>
+            添加 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.ProduceDataEntryController.InsertReturnIdentity(WebFirst.Entities.ProduceDataEntry)">
+            <summary>
+            添加返回自增
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.ProduceDataEntryController.Update(WebFirst.Entities.ProduceDataEntry)">
+            <summary>
+            修改
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.ProduceDataEntryController.CommonPage(WebFirst.Services.QueryParameters,System.Int32,System.Int32)">
+            <summary>
+            通用分页 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.UserController.GetList">
+            <summary>
+            获取所有
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.UserController.GetById(System.Int32)">
+            <summary>
+            根据主键获取
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.UserController.DeleteByIds(System.Object[])">
+            <summary>
+            根据主键删除
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.UserController.Add(WebFirst.Entities.User)">
+            <summary>
+            添加 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.UserController.InsertReturnIdentity(WebFirst.Entities.User)">
+            <summary>
+            添加返回自增
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.UserController.Update(WebFirst.Entities.User)">
+            <summary>
+            修改
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.UserController.CommonPage(WebFirst.Services.QueryParameters,System.Int32,System.Int32)">
+            <summary>
+            通用分页 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.UserController.LoginUser(Newtonsoft.Json.Linq.JObject)">
+            <summary>
+            登陆校验
+            </summary>
+            <param name="e"></param>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.User_PowerController.GetList">
+            <summary>
+            获取所有
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.User_PowerController.GetById(System.Int32)">
+            <summary>
+            根据主键获取
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.User_PowerController.DeleteByIds(System.Object[])">
+            <summary>
+            根据主键删除
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.User_PowerController.Add(WebFirst.Entities.User_Power)">
+            <summary>
+            添加 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.User_PowerController.InsertReturnIdentity(WebFirst.Entities.User_Power)">
+            <summary>
+            添加返回自增
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.User_PowerController.Update(WebFirst.Entities.User_Power)">
+            <summary>
+            修改
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Controllers.User_PowerController.CommonPage(WebFirst.Services.QueryParameters,System.Int32,System.Int32)">
+            <summary>
+            通用分页 
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="P:WebFirst.Api.Models.ResponseResult`1.Status">
+            <summary>
+            状态结果
+            </summary>
+        </member>
+        <member name="P:WebFirst.Api.Models.ResponseResult`1.Message">
+            <summary>
+            消息描述
+            </summary>
+        </member>
+        <member name="P:WebFirst.Api.Models.ResponseResult`1.Data">
+            <summary>
+            返回结果
+            </summary>
+        </member>
+        <member name="M:WebFirst.Api.Models.ResponseResult`1.SuccessResult(`0)">
+            <summary>
+            成功状态返回结果
+            </summary>
+            <param name="result">返回的数据</param>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Models.ResponseResult`1.FailResult(System.String)">
+            <summary>
+            失败状态返回结果
+            </summary>
+            <param name="code">状态码</param>
+            <param name="msg">失败信息</param>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Models.ResponseResult`1.ErrorResult(System.String)">
+            <summary>
+            异常状态返回结果
+            </summary>
+            <param name="code">状态码</param>
+            <param name="msg">异常信息</param>
+            <returns></returns>
+        </member>
+        <member name="M:WebFirst.Api.Models.ResponseResult`1.Result(WebFirst.Api.Models.ResultStatus,`0,System.String)">
+            <summary>
+            自定义状态返回结果
+            </summary>
+            <param name="status"></param>
+            <param name="result"></param>
+            <returns></returns>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:WebFirst.Api.Models.ResponseResult`1.op_Implicit(`0)~WebFirst.Api.Models.ResponseResult{`0}" -->
+        <member name="M:WebFirst.Api.Models.EnumHelper.GetEnumDescription``1(System.Object)">
+            <summary>
+            得到枚举的DescriptionAttribute值。
+            </summary>
+            <typeparam name="TEnum"></typeparam>
+            <param name="value"></param>
+            <returns></returns>
+        </member>
+        <member name="T:WebFirst.Api.Properties.Resources">
+            <summary>
+              一个强类型的资源类，用于查找本地化的字符串等。
+            </summary>
+        </member>
+        <member name="P:WebFirst.Api.Properties.Resources.ResourceManager">
+            <summary>
+              返回此类使用的缓存的 ResourceManager 实例。
+            </summary>
+        </member>
+        <member name="P:WebFirst.Api.Properties.Resources.Culture">
+            <summary>
+              重写当前线程的 CurrentUICulture 属性，对
+              使用此强类型资源类的所有资源查找执行重写。
+            </summary>
+        </member>
+    </members>
+</doc>

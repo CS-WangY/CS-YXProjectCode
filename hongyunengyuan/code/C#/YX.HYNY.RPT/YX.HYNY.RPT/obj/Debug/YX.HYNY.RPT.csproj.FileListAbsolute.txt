@@ -1,0 +1,12 @@
+D:\WordFolders\YXProjectCode\宏宇能源\code\C#\YX.HYNY.RPT\YX.HYNY.RPT\bin\Debug\YX.HYNY.RPT.dll
+D:\WordFolders\YXProjectCode\宏宇能源\code\C#\YX.HYNY.RPT\YX.HYNY.RPT\bin\Debug\YX.HYNY.RPT.pdb
+D:\WordFolders\YXProjectCode\宏宇能源\code\C#\YX.HYNY.RPT\YX.HYNY.RPT\bin\Debug\Kingdee.BOS.App.dll
+D:\WordFolders\YXProjectCode\宏宇能源\code\C#\YX.HYNY.RPT\YX.HYNY.RPT\bin\Debug\Kingdee.BOS.Contracts.dll
+D:\WordFolders\YXProjectCode\宏宇能源\code\C#\YX.HYNY.RPT\YX.HYNY.RPT\bin\Debug\Kingdee.BOS.Core.dll
+D:\WordFolders\YXProjectCode\宏宇能源\code\C#\YX.HYNY.RPT\YX.HYNY.RPT\bin\Debug\Kingdee.BOS.DataEntity.dll
+D:\WordFolders\YXProjectCode\宏宇能源\code\C#\YX.HYNY.RPT\YX.HYNY.RPT\bin\Debug\Kingdee.BOS.dll
+D:\WordFolders\YXProjectCode\宏宇能源\code\C#\YX.HYNY.RPT\YX.HYNY.RPT\bin\Debug\Kingdee.K3.SCM.App.Stock.Report.dll
+D:\WordFolders\YXProjectCode\宏宇能源\code\C#\YX.HYNY.RPT\YX.HYNY.RPT\bin\Debug\Oracle.DataAccess.dll
+D:\WordFolders\YXProjectCode\宏宇能源\code\C#\YX.HYNY.RPT\YX.HYNY.RPT\obj\Debug\YX.HYNY.RPT.dll
+D:\WordFolders\YXProjectCode\宏宇能源\code\C#\YX.HYNY.RPT\YX.HYNY.RPT\obj\Debug\YX.HYNY.RPT.pdb
+D:\WordFolders\YXProjectCode\宏宇能源\code\C#\YX.HYNY.RPT\YX.HYNY.RPT\obj\Debug\YX.HYNY.RPT.csprojResolveAssemblyReference.cache

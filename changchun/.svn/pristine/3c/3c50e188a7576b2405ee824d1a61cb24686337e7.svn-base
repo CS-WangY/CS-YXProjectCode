@@ -1,0 +1,158 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Reflection;
+using SqlSugar;
+using WebFirst.ExtensionModels;
+
+namespace WebFirst.Entities
+{
+    /// <summary>
+    /// 医废机构
+    ///</summary>
+    [SugarTable("t_MedicalOrg")]
+    [Menu(index = 1, title = "医疗机构")]
+    public class MedicalOrg
+    {
+        /// <summary>
+        /// 主键 
+        ///</summary>
+         [SugarColumn(ColumnName="FID" ,IsPrimaryKey = true ,IsIdentity = true  )]
+         public int FID { get; set; }
+        /// <summary>
+        /// 编码 
+        ///</summary>
+         [SugarColumn(ColumnName="FCode"    )]
+         public string FCode { get; set; }
+        /// <summary>
+        /// 名称 
+        ///</summary>
+         [SugarColumn(ColumnName="FName"    )]
+         public string FName { get; set; }
+        /// <summary>
+        /// 日期 
+        ///</summary>
+         [SugarColumn(ColumnName="FDate"    )]
+         public DateTime? FDate { get; set; }
+        /// <summary>
+        /// 创建人 
+        ///</summary>
+         [SugarColumn(ColumnName="FCreatorId"    )]
+         public int? FCreatorId { get; set; }
+        /// <summary>
+        /// 创建日期 
+        ///</summary>
+         [SugarColumn(ColumnName="FCreateDate"    )]
+         public DateTime? FCreateDate { get; set; }
+        /// <summary>
+        /// 修改人 
+        ///</summary>
+         [SugarColumn(ColumnName="FModifierId"    )]
+         public int? FModifierId { get; set; }
+        /// <summary>
+        /// 修改日期 
+        ///</summary>
+         [SugarColumn(ColumnName="FModifyDate"    )]
+         public DateTime? FModifyDate { get; set; }
+        /// <summary>
+        /// 地址 
+        ///</summary>
+         [SugarColumn(ColumnName="FAddress"    )]
+         public string FAddress { get; set; }
+        /// <summary>
+        /// 类别 
+        ///</summary>
+         [SugarColumn(ColumnName="FMedicalType"    )]
+         public string FMedicalType { get; set; }
+        /// <summary>
+        /// 机构联系人 
+        ///</summary>
+         [SugarColumn(ColumnName="FContact"    )]
+         public string FContact { get; set; }
+        /// <summary>
+        /// 机构联系电话 
+        ///</summary>
+         [SugarColumn(ColumnName="FPhone"    )]
+         public string FPhone { get; set; }
+        /// <summary>
+        /// 年产量(吨) 
+        ///</summary>
+         [SugarColumn(ColumnName="FYearOutputT"    )]
+         public decimal? FYearOutputT { get; set; }
+        /// <summary>
+        /// 年产量(千克) 
+        ///</summary>
+         [SugarColumn(ColumnName="FYearOutputK"    )]
+         public decimal? FYearOutputK { get; set; }
+        /// <summary>
+        /// 实际处置量(吨) 
+        ///</summary>
+         [SugarColumn(ColumnName="FDisposalVolT"    )]
+         public decimal? FDisposalVolT { get; set; }
+        /// <summary>
+        /// 实际处置量(千克) 
+        ///</summary>
+         [SugarColumn(ColumnName="FDisposalVolK"    )]
+         public decimal? FDisposalVolK { get; set; }
+        /// <summary>
+        /// 联单方式 
+        ///</summary>
+         [SugarColumn(ColumnName="FJoinType"    )]
+         public string FJoinType { get; set; }
+        /// <summary>
+        /// 处置协议签订人 
+        ///</summary>
+         [SugarColumn(ColumnName="FProtocolUser"    )]
+         public string FProtocolUser { get; set; }
+        /// <summary>
+        /// 协议签订日期 
+        ///</summary>
+         [SugarColumn(ColumnName="FProtocolDate"    )]
+         public DateTime? FProtocolDate { get; set; }
+        /// <summary>
+        /// 协议开始日期 
+        ///</summary>
+         [SugarColumn(ColumnName="FProtocolSDate"    )]
+         public DateTime? FProtocolSDate { get; set; }
+        /// <summary>
+        /// 协议终止日期 
+        ///</summary>
+         [SugarColumn(ColumnName="FProtocolEDate"    )]
+         public DateTime? FProtocolEDate { get; set; }
+        /// <summary>
+        /// 车辆号牌 
+        ///</summary>
+         [SugarColumn(ColumnName="FCarPlate"    )]
+         public string FCarPlate { get; set; }
+        /// <summary>
+        /// 司机 
+        ///</summary>
+         [SugarColumn(ColumnName="FCarUser"    )]
+         public string FCarUser { get; set; }
+        /// <summary>
+        /// 押运员 
+        ///</summary>
+         [SugarColumn(ColumnName="FEscort"    )]
+         public string FEscort { get; set; }
+        /// <summary>
+        /// 清运方式 
+        ///</summary>
+         [SugarColumn(ColumnName="FTransportType"    )]
+         public string FTransportType { get; set; }
+        /// <summary>
+        /// 清运频次 
+        ///</summary>
+         [SugarColumn(ColumnName="FTransportRate"    )]
+         public string FTransportRate { get; set; }
+        /// <summary>
+        /// 处置单位 
+        ///</summary>
+         [SugarColumn(ColumnName="FDisposalOrg"    )]
+         public string FDisposalOrg { get; set; }
+        /// <summary>
+        /// 机构处置类型 
+        ///</summary>
+         [SugarColumn(ColumnName="FType"    )]
+         public int? FType { get; set; }
+    }
+}

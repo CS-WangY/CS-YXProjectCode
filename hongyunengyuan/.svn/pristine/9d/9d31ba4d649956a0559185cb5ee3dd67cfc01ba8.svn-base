@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<KDSolution xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Id="605a1235-5a4e-451c-9600-683537ddab07">
+  <VersionDealType />
+  <CompositePackageDef>
+    <Target>CompileAndPackage</Target>
+    <Seq>0</Seq>
+    <ComponentPath>KD-Composite-Package.pkgdef</ComponentPath>
+    <Type>CompositePackage</Type>
+  </CompositePackageDef>
+  <DCInfo>
+    <User>司勇</User>
+    <LocalId>2052</LocalId>
+    <AuthModel>1</AuthModel>
+  </DCInfo>
+</KDSolution>

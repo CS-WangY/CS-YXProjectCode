@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CompositePackage xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Id>5062a6d7-c174-4ea7-b13f-b17b9ad4a7e3</Id>
+  <MasterId>K3Cloud</MasterId>
+  <Name>客户对账单部署包</Name>
+  <Developer>
+    <Id>IBKJ-JNMJ-OLKZ-QMVR-BKFO</Id>
+    <DevCode>WJJT</DevCode>
+    <Level>1</Level>
+    <Name>WJJT</Name>
+  </Developer>
+  <RequiredPackages />
+  <IsSuperPkg>false</IsSuperPkg>
+  <IncludedExtended>false</IncludedExtended>
+  <DevPhase>Unknown</DevPhase>
+  <CanBeStopped>false</CanBeStopped>
+  <DeployEdition>ALL</DeployEdition>
+  <PatchType>ALL</PatchType>
+  <Deploy>Business</Deploy>
+  <PackageCategory>FuncPackage</PackageCategory>
+  <IsReplace>true</IsReplace>
+  <LocaleId>0</LocaleId>
+  <ChildPkgDefs>
+    <ChildExtPkgItem>
+      <Target>CompileAndPackage</Target>
+      <OutDir>AM</OutDir>
+      <Seq>0</Seq>
+      <Name>Assembly Package</Name>
+      <ComponentPath>Code\app.pkgdef</ComponentPath>
+      <Type>AssemblyModel</Type>
+    </ChildExtPkgItem>
+    <ChildExtPkgItem>
+      <Target>CompileAndPackage</Target>
+      <OutDir>DM</OutDir>
+      <Seq>0</Seq>
+      <Name>MetaData Package</Name>
+      <ComponentPath>DataModel\meta.pkgdef</ComponentPath>
+      <Type>DataModel</Type>
+    </ChildExtPkgItem>
+  </ChildPkgDefs>
+  <Children />
+</CompositePackage>

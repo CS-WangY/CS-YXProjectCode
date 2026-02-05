@@ -1,0 +1,15 @@
+C:\code\WebFirst\Demo01\Services\bin\Release\net6.0\WebFirst.Services.deps.json
+C:\code\WebFirst\Demo01\Services\bin\Release\net6.0\WebFirst.Services.dll
+C:\code\WebFirst\Demo01\Services\bin\Release\net6.0\WebFirst.Services.pdb
+C:\code\WebFirst\Demo01\Services\bin\Release\net6.0\WebFirst.Entities.dll
+C:\code\WebFirst\Demo01\Services\bin\Release\net6.0\WebFirst.Entities.pdb
+C:\code\WebFirst\Demo01\Services\obj\Release\net6.0\WebFirst.Services.csproj.AssemblyReference.cache
+C:\code\WebFirst\Demo01\Services\obj\Release\net6.0\WebFirst.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\code\WebFirst\Demo01\Services\obj\Release\net6.0\WebFirst.Services.AssemblyInfoInputs.cache
+C:\code\WebFirst\Demo01\Services\obj\Release\net6.0\WebFirst.Services.AssemblyInfo.cs
+C:\code\WebFirst\Demo01\Services\obj\Release\net6.0\WebFirst.Services.csproj.CoreCompileInputs.cache
+C:\code\WebFirst\Demo01\Services\obj\Release\net6.0\WebFirst.Services.csproj.CopyComplete
+C:\code\WebFirst\Demo01\Services\obj\Release\net6.0\WebFirst.Services.dll
+C:\code\WebFirst\Demo01\Services\obj\Release\net6.0\refint\WebFirst.Services.dll
+C:\code\WebFirst\Demo01\Services\obj\Release\net6.0\WebFirst.Services.pdb
+C:\code\WebFirst\Demo01\Services\obj\Release\net6.0\ref\WebFirst.Services.dll

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<KDSolution xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Id="2d345138-afda-4ab5-8993-013c873043a8">
+  <DevView>Standard</DevView>
+  <OutTargetBaseDir>
+  </OutTargetBaseDir>
+  <TopClass>
+  </TopClass>
+  <ProjectRefPath>
+  </ProjectRefPath>
+  <IsAutoCheckIn>1</IsAutoCheckIn>
+  <IsStartScc>1</IsStartScc>
+  <LastExpandPackageNodeID>-1</LastExpandPackageNodeID>
+  <SCCCfg>
+  </SCCCfg>
+</KDSolution>

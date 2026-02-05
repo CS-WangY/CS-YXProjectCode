@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CompositePackage xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Id>0dabc308-69d5-4031-b6f8-018bb7af1309</Id>
+  <MasterId>K3Cloud</MasterId>
+  <Name>物料收发汇总表及收发明细表</Name>
+  <Developer>
+    <Id>IBHC-LMFG-QIMZ-SCXH-QMVF</Id>
+    <DevCode>HYNY</DevCode>
+    <Level>1</Level>
+    <Name>HYNY</Name>
+  </Developer>
+  <RequiredPackages />
+  <IsSuperPkg>false</IsSuperPkg>
+  <IncludedExtended>false</IncludedExtended>
+  <DevPhase>Unknown</DevPhase>
+  <CanBeStopped>false</CanBeStopped>
+  <DeployEdition>ALL</DeployEdition>
+  <PatchType>ALL</PatchType>
+  <Deploy>Business</Deploy>
+  <PackageCategory>FuncPackage</PackageCategory>
+  <IsReplace>true</IsReplace>
+  <LocaleId>0</LocaleId>
+  <ChildPkgDefs>
+    <ChildExtPkgItem>
+      <Target>CompileAndPackage</Target>
+      <OutDir>AM</OutDir>
+      <Seq>0</Seq>
+      <Name>Assembly Package</Name>
+      <ComponentPath>Code\app.pkgdef</ComponentPath>
+      <Type>AssemblyModel</Type>
+    </ChildExtPkgItem>
+    <ChildExtPkgItem>
+      <Target>CompileAndPackage</Target>
+      <OutDir>DM</OutDir>
+      <Seq>0</Seq>
+      <Name>MetaData Package</Name>
+      <ComponentPath>DataModel\meta.pkgdef</ComponentPath>
+      <Type>DataModel</Type>
+    </ChildExtPkgItem>
+  </ChildPkgDefs>
+  <Children />
+</CompositePackage>

@@ -1,0 +1,5 @@
+D:\Push\Yx.Mining.ConvertPlugIn\Yx.Mining.ConvertPlugIn.dll
+D:\Push\Yx.Mining.ConvertPlugIn\Yx.Mining.ConvertPlugIn.pdb
+D:\Work\Yx.Mining.ConvertPlugIn\Yx.Mining.ConvertPlugIn\obj\Debug\Yx.Mining.ConvertPlugIn.dll
+D:\Work\Yx.Mining.ConvertPlugIn\Yx.Mining.ConvertPlugIn\obj\Debug\Yx.Mining.ConvertPlugIn.pdb
+D:\Work\Yx.Mining.ConvertPlugIn\Yx.Mining.ConvertPlugIn\obj\Debug\Yx.Mining.ConvertPlugIn.csprojResolveAssemblyReference.cache

@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121.
+-->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>C:\code\WebFirst\Demo01\Api\bin\Release\net6.0\publish\</_PublishTargetUrl>
+    <History>True|2022-10-15T03:54:06.7102691Z;True|2022-10-14T18:10:40.6055141+08:00;True|2022-10-14T18:01:10.4154359+08:00;True|2022-10-14T17:40:20.9600701+08:00;True|2022-10-14T16:35:45.7315155+08:00;True|2022-10-14T16:22:03.0143079+08:00;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+</Project>

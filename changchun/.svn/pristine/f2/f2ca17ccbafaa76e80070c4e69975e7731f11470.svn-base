@@ -1,0 +1,94 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using SqlSugar;
+namespace WebFirst.Entities
+{
+    /// <summary>
+    /// 外委处置分录
+    ///</summary>
+    [SugarTable("t_OutsourcDisposalEntry")]
+    public class OutsourcDisposalEntry
+    {
+        /// <summary>
+        /// 主键 
+        ///</summary>
+         [SugarColumn(ColumnName="FEntryID" ,IsPrimaryKey = true ,IsIdentity = true  )]
+         public int FEntryID { get; set; }
+        /// <summary>
+        /// 外键 
+        ///</summary>
+         [SugarColumn(ColumnName="FID"    )]
+         public int? FID { get; set; }
+        /// <summary>
+        /// 联单发起日期 
+        ///</summary>
+         [SugarColumn(ColumnName="FSDate"    )]
+         public DateTime? FSDate { get; set; }
+        /// <summary>
+        /// 序号 
+        ///</summary>
+         [SugarColumn(ColumnName="FSEQ"    )]
+         public int? FSEQ { get; set; }
+        /// <summary>
+        /// 纸质联单编号 
+        ///</summary>
+         [SugarColumn(ColumnName="FBillNo"    )]
+         public string FBillNo { get; set; }
+        /// <summary>
+        /// 移出人名称 
+        ///</summary>
+         [SugarColumn(ColumnName="FUserName"    )]
+         public string FUserName { get; set; }
+        /// <summary>
+        /// 移出人所在县（市）区 
+        ///</summary>
+         [SugarColumn(ColumnName="FAddress"    )]
+         public string FAddress { get; set; }
+        /// <summary>
+        /// 移出人类别 
+        ///</summary>
+         [SugarColumn(ColumnName="FMoveType"    )]
+         public string FMoveType { get; set; }
+        /// <summary>
+        /// 废物名称 
+        ///</summary>
+         [SugarColumn(ColumnName="FScrapsName"    )]
+         public string FScrapsName { get; set; }
+        /// <summary>
+        /// 废物代码 
+        ///</summary>
+         [SugarColumn(ColumnName="FScrapsCode"    )]
+         public string FScrapsCode { get; set; }
+        /// <summary>
+        /// 联单填写重量（吨） 
+        ///</summary>
+         [SugarColumn(ColumnName="FZL"    )]
+         public decimal? FZL { get; set; }
+        /// <summary>
+        /// 承运方名称 
+        ///</summary>
+         [SugarColumn(ColumnName="FCYFNAME"    )]
+         public string FCYFNAME { get; set; }
+        /// <summary>
+        /// 处置方名称 
+        ///</summary>
+         [SugarColumn(ColumnName="FCZFNAME"    )]
+         public string FCZFNAME { get; set; }
+        /// <summary>
+        /// 处置单位入场时间 
+        ///</summary>
+         [SugarColumn(ColumnName="FCZDWDATE"    )]
+         public DateTime? FCZDWDATE { get; set; }
+        /// <summary>
+        /// 承运车辆车牌号 
+        ///</summary>
+         [SugarColumn(ColumnName="FCYCLCPH"    )]
+         public string FCYCLCPH { get; set; }
+        /// <summary>
+        /// 处置单位入场复秤重量（吨） 
+        ///</summary>
+         [SugarColumn(ColumnName="FRCZL"    )]
+         public decimal? FRCZL { get; set; }
+    }
+}

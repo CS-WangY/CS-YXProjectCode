@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "WebFirst.Api": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "http://localhost:5000/swagger/index.html",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "http://localhost:5000;http://localhost:49389"
+    }
+  }
+}

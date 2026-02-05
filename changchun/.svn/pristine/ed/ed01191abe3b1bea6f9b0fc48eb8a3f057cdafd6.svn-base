@@ -1,0 +1,74 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using SqlSugar;
+namespace WebFirst.Entities
+{
+    /// <summary>
+    /// 同行业处置单分录
+    ///</summary>
+    [SugarTable("t_IndustryDisposalEntry")]
+    public class IndustryDisposalEntry
+    {
+        /// <summary>
+        /// 主键 
+        ///</summary>
+         [SugarColumn(ColumnName="FEntryID" ,IsPrimaryKey = true ,IsIdentity = true  )]
+         public int FEntryID { get; set; }
+        /// <summary>
+        /// 外键 
+        ///</summary>
+         [SugarColumn(ColumnName="FID"    )]
+         public int? FID { get; set; }
+        /// <summary>
+        /// 序号 
+        ///</summary>
+         [SugarColumn(ColumnName="FSEQ"    )]
+         public int? FSEQ { get; set; }
+        /// <summary>
+        /// 处置单位 
+        ///</summary>
+         [SugarColumn(ColumnName="FDisposalName"    )]
+         public string FDisposalName { get; set; }
+        /// <summary>
+        /// 车牌号 
+        ///</summary>
+         [SugarColumn(ColumnName="FCarPlate"    )]
+         public string FCarPlate { get; set; }
+        /// <summary>
+        /// 感染性 
+        ///</summary>
+         [SugarColumn(ColumnName="Fgrxkg"    )]
+         public decimal? Fgrxkg { get; set; }
+        /// <summary>
+        /// 损伤性 
+        ///</summary>
+         [SugarColumn(ColumnName="Fsxxkg"    )]
+         public decimal? Fsxxkg { get; set; }
+        /// <summary>
+        /// 病理性 
+        ///</summary>
+         [SugarColumn(ColumnName="Fblxkg"    )]
+         public decimal? Fblxkg { get; set; }
+        /// <summary>
+        /// 药物性 
+        ///</summary>
+         [SugarColumn(ColumnName="Fywxkg"    )]
+         public decimal? Fywxkg { get; set; }
+        /// <summary>
+        /// 化学性 
+        ///</summary>
+         [SugarColumn(ColumnName="Fhxxkg"    )]
+         public decimal? Fhxxkg { get; set; }
+        /// <summary>
+        /// 移出单位 
+        ///</summary>
+         [SugarColumn(ColumnName="FMoveName"    )]
+         public string FMoveName { get; set; }
+        /// <summary>
+        /// 移出单位区域 
+        ///</summary>
+         [SugarColumn(ColumnName="FMoveAddress"    )]
+         public string FMoveAddress { get; set; }
+    }
+}

@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<AssemblyModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Id>d6bade39-7755-4534-a852-557a44b24bfa</Id>
+  <MasterId>K3Cloud</MasterId>
+  <Name>程序集包</Name>
+  <Developer>
+    <Id>IBHC-LMFG-QIMZ-SCXH-QMVF</Id>
+    <DevCode>HYNY</DevCode>
+    <Level>1</Level>
+    <Name>HYNY</Name>
+  </Developer>
+  <RequiredPackages />
+  <IsSuperPkg>false</IsSuperPkg>
+  <IncludedExtended>false</IncludedExtended>
+  <DevPhase>Unknown</DevPhase>
+  <CanBeStopped>false</CanBeStopped>
+  <DeployEdition>ALL</DeployEdition>
+  <PatchType>ALL</PatchType>
+  <Deploy>Business</Deploy>
+  <PackageCategory>FuncPackage</PackageCategory>
+  <IsReplace>true</IsReplace>
+  <LocaleId>0</LocaleId>
+  <PlugIns />
+  <KDServices>
+    <DataEntities />
+    <Contracts />
+    <ServiceHelpers />
+    <AppServices />
+    <Resources />
+  </KDServices>
+  <OtherComponents />
+  <TestPlugIns />
+  <Resources>
+    <KDComponent xsi:type="ConentComponent">
+      <Target>CompileAndPackage</Target>
+      <Name>YX.HYNY.RPT.dll</Name>
+      <ComponentPath>..\CommonFile\YX.HYNY.RPT.dll</ComponentPath>
+      <Type>ContentFile</Type>
+      <OpeType>AddOrUpdate</OpeType>
+      <IsSign>false</IsSign>
+      <IsIgnoreError>false</IsIgnoreError>
+      <OutputPath>BIN</OutputPath>
+    </KDComponent>
+  </Resources>
+  <BusinessPlugIns />
+</AssemblyModel>
